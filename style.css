@@ -48,6 +48,12 @@ footer { padding: 22px 0 32px; text-align: right; font-size: 1rem; }
 li::marker { color: var(--herb); }
 .instructions strong { font-weight: 600; }
 .instructions p { margin: .3rem 0 1.35rem; color: var(--muted); }
+@media screen and (min-width: 651px) {
+  .recipe { max-width: 960px; margin-inline: auto; padding-top: 28px; }
+  .recipe h1 { font-size: clamp(2rem, 3.3vw, 2.5rem); }
+  .recipe-intro, .recipe-body { grid-template-columns: 1fr 1.15fr; column-gap: clamp(24px, 4vw, 48px); }
+  .cake-photo { aspect-ratio: 1.85; }
+}
 @media (max-width: 650px) {
   body { width: calc(100% - 36px); }
   .masthead { min-height: 64px; }
