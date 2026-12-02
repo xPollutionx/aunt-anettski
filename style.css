@@ -33,7 +33,7 @@ h1, h2, h3, .brand, footer { font-family: var(--serif); font-weight: 400; }
 .masthead, .section-head, .entry { display: flex; align-items: center; justify-content: space-between; }
 .masthead { min-height: 84px; border-bottom: 1px solid var(--rule); }
 .brand { font-size: 2rem; letter-spacing: -.035em; }
-.brand span, h1 em, footer i { color: var(--herb); }
+.brand span, h1 em { color: var(--herb); }
 .back { padding: 10px 0 10px 10px; font-size: .91rem; }
 .back:hover, figcaption a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .opening {
