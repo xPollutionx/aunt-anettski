@@ -38,8 +38,8 @@ h1, h2, .brand { font-weight: 600; }
 .entry:hover .arrow { background: var(--herb); color: var(--paper); }
 footer { padding: 22px 0 32px; text-align: right; font-size: 1rem; }
 .recipe { padding: 42px 3% 72px; }
-.recipe-intro { display: grid; grid-template-columns: minmax(0, 1fr) min(24%, 180px); align-items: center; gap: 1.5rem; }
-.cake-photo { display: block; width: 100%; height: auto; }
+.recipe-intro { display: grid; grid-template-columns: minmax(0, 1fr) min(30%, 260px); align-items: center; gap: 1.5rem; }
+.cake-photo { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .recipe h1 { line-height: 1.15; font-size: clamp(2rem,4vw,3rem); margin: 12px 0 18px; }
 .recipe-body { display: grid; grid-template-columns: 1fr 1.65fr; gap: clamp(32px,6vw,96px); border-top: 1px solid var(--rule); margin-top: 32px; padding-top: 27px; }
 .recipe-body h2 { font-size: 1.6rem; line-height: 1.2; margin-bottom: 16px; }
@@ -55,8 +55,12 @@ li::marker { color: var(--herb); }
   .entry { padding: 18px 0 22px; }
   .arrow { width: 34px; height: 34px; }
   .recipe { padding: 30px 0; }
-  .recipe-intro, .recipe-body { grid-template-columns: 1fr; }
-  .cake-photo { max-width: 140px; }
+  .recipe-intro { grid-template-columns: minmax(0, 1fr) min(40%, 170px); gap: 1rem; }
+  .recipe-intro > div { display: contents; }
+  .recipe-intro h1 { margin: 0; }
+  .recipe-intro p { grid-column: 1 / -1; }
+  .cake-photo { grid-column: 2; grid-row: 1; }
+  .recipe-body { grid-template-columns: 1fr; }
 }
 @media print {
   :root { color-scheme: light; --ink: black; --muted: #333; --paper: white; --herb: #333; }
