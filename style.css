@@ -30,7 +30,7 @@ h1, h2, .brand { font-weight: 600; }
 .masthead { gap: .75rem; }
 .back { white-space: nowrap; padding: 10px 0; font-size: .91rem; }
 .back:hover { text-decoration: underline; text-underline-offset: .25em; }
-.entry { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: clamp(8px, 2vw, 20px); padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.entry { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(8px, 2vw, 20px); padding: 16px 0; border-bottom: 1px solid var(--rule); }
 .entry h2 { font-size: clamp(1.55rem,3vw,2.2rem); line-height: 1.15; }
 .entry img { display: block; width: clamp(48px, 8vw, 80px); height: auto; }
 .recipe-intro p { color: var(--muted); }
