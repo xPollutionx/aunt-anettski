@@ -36,9 +36,6 @@ h1, h2, .brand, footer { font-family: var(--serif); font-weight: 400; }
 .brand span { color: var(--herb); }
 .back { padding: 10px 0 10px 10px; font-size: .91rem; }
 .back:hover { text-decoration: underline; text-underline-offset: .25em; }
-.index-head { padding: 17px 0 13px; border-bottom: 1px solid var(--rule); }
-.index-head h1 { font-size: 1.5rem; line-height: 1.15; }
-.index-head p { margin-top: 4px; color: var(--muted); font-size: .8125rem; line-height: 1.45; }
 .category, .eyebrow, dt { font: .78rem/1.5 ui-monospace, monospace; }
 .category, .eyebrow, dt { color: var(--herb); }
 .entry { gap: 1rem; padding: 20px 0 24px; border-bottom: 1px solid var(--rule); }
