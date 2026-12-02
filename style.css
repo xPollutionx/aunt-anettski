@@ -28,7 +28,7 @@ body {
 }
 a { color: inherit; text-decoration: none; }
 a:focus-visible { outline: 2px solid var(--herb); outline-offset: 4px; }
-h1, h2, p, dl, dd { margin: 0; }
+h1, h2, p { margin: 0; }
 h1, h2, .brand, footer { font-family: var(--serif); font-weight: 400; }
 .masthead, .entry { display: flex; align-items: center; justify-content: space-between; }
 .masthead { min-height: 84px; border-bottom: 1px solid var(--rule); }
@@ -36,11 +36,9 @@ h1, h2, .brand, footer { font-family: var(--serif); font-weight: 400; }
 .brand span { color: var(--herb); }
 .back { padding: 10px 0 10px 10px; font-size: .91rem; }
 .back:hover { text-decoration: underline; text-underline-offset: .25em; }
-.category, .eyebrow, dt { font: .78rem/1.5 ui-monospace, monospace; }
-.category, .eyebrow, dt { color: var(--herb); }
 .entry { gap: 1rem; padding: 20px 0 24px; border-bottom: 1px solid var(--rule); }
 .entry h2 { font-size: clamp(2.35rem,4.4vw,3.8rem); line-height: 1.15; letter-spacing: -.025em; margin: 3px 0 6px; }
-.entry p, .byline { color: var(--muted); }
+.entry p, .recipe-intro p { color: var(--muted); }
 .arrow { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid var(--rule); border-radius: 50%; font-size: 1.4rem; }
 .entry:hover h2, .entry:focus-visible h2 { color: var(--herb); }
 .entry:hover .arrow { background: var(--herb); color: var(--paper); }
@@ -49,7 +47,6 @@ footer { padding: 22px 0 32px; text-align: right; font-size: 1.4rem; }
 .recipe-intro { display: grid; grid-template-columns: minmax(0, 1fr) min(24%, 180px); align-items: center; gap: 1.5rem; }
 .cake-photo { display: block; width: 100%; height: auto; }
 .recipe h1 { line-height: .92; letter-spacing: -.038em; font-size: clamp(3.6rem,8vw,7.2rem); margin: 12px 0 18px; }
-.recipe-facts { display: flex; gap: 3rem; margin-top: 24px; }
 .recipe-body { display: grid; grid-template-columns: 1fr 1.65fr; gap: clamp(32px,6vw,96px); border-top: 1px solid var(--rule); margin-top: 32px; padding-top: 27px; }
 .recipe-body h2 { font-size: 2.6rem; line-height: 1.2; margin-bottom: 16px; }
 .recipe-body ul, .recipe-body ol { padding-left: 1.3rem; margin: 0; }
